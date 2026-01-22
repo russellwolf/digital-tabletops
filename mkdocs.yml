@@ -1,0 +1,7 @@
+site_name: Digital TableTops Documentation
+nav: 
+    - Home: index.md
+    - About: about.md
+theme: readthedocs
+https://your-username.github.io/your-repo-name/
+site_url: https://your-username.github.io/your-repo-name/
